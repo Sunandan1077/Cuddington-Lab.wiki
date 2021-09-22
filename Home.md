@@ -1,1 +1,1 @@
-# welcome to the Cuddington lab
+# Welcome to the Cuddington lab
