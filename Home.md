@@ -1,1 +1,1 @@
-#Welcome to the Cuddington-Lab wiki!
+# welcome to the Cuddington lab
